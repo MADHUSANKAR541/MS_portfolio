@@ -1,0 +1,60 @@
+:root {
+  --primary-color: #6a0dad;
+  --secondary-color: #a94bcf;
+  
+  --light-background: #f4f4f9;
+  --light-text: #333333;
+  --light-card-bg: #ffffff;
+  --light-header-scrolled-bg: rgba(244, 244, 249, 0.8);
+  --light-hero-bg: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
+  --light-hero-text: #333333;
+
+  --dark-background: #1a1a1a;
+  --dark-text: #f4f4f9;
+  --dark-card-bg: #2c2c2c;
+  --dark-header-scrolled-bg: rgba(26, 26, 26, 0.8);
+  --dark-hero-bg: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+  --dark-hero-text: #ffffff;
+
+  // Footer
+  --light-footer-bg: #e0e0e0;
+  --light-footer-text: #333333;
+  --dark-footer-bg: #111111;
+  --dark-footer-text: #f4f4f9;
+
+  // Modal Overlay
+  --light-modal-overlay-bg: rgba(244, 244, 249, 0.7);
+  --light-modal-overlay-blur: blur(2px);
+  --dark-modal-overlay-bg: rgba(0, 0, 0, 0.7);
+  --dark-modal-overlay-blur: blur(5px);
+}
+
+[data-theme='light'] {
+  --primary-color: #6a0dad;
+  --secondary-color: #a94bcf;
+  --background-color: var(--light-background);
+  --text-color: var(--light-text);
+  --card-bg-color: var(--light-card-bg);
+  --header-scrolled-bg: var(--light-header-scrolled-bg);
+  --hero-bg: var(--light-hero-bg);
+  --hero-text-color: var(--light-hero-text);
+  --footer-bg: var(--light-footer-bg);
+  --footer-text: var(--light-footer-text);
+  --modal-overlay-bg: var(--light-modal-overlay-bg);
+  --modal-overlay-blur: var(--light-modal-overlay-blur);
+}
+
+[data-theme='dark'] {
+  --primary-color: #6a0dad;
+  --secondary-color: #a94bcf;
+  --background-color: var(--dark-background);
+  --text-color: var(--dark-text);
+  --card-bg-color: var(--dark-card-bg);
+  --header-scrolled-bg: var(--dark-header-scrolled-bg);
+  --hero-bg: var(--dark-hero-bg);
+  --hero-text-color: var(--dark-hero-text);
+  --footer-bg: var(--dark-footer-bg);
+  --footer-text: var(--dark-footer-text);
+  --modal-overlay-bg: var(--dark-modal-overlay-bg);
+  --modal-overlay-blur: var(--dark-modal-overlay-blur);
+} 
