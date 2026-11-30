@@ -27,7 +27,11 @@ const experience = [
     role: 'Prompt Engineering Intern',
     company: 'Ozibook',
     duration: 'Dec 2024 – Mar 2025',
-    description: 'Crafted and tested advanced AI prompts for real-world applications.',
+    description: [
+      'Crafted and tested advanced AI prompts for real-world applications.',
+      'Designed structured prompts with clear instructions, context and output formats to improve response relevance.',
+      'Evaluated and refined generated outputs for accuracy, consistency and edge cases.',
+    ],
   },
 ];
 
