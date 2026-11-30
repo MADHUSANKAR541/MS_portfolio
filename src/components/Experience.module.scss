@@ -67,6 +67,7 @@
   box-shadow: 0 2px 16px rgba(0,0,0,0.10);
   margin-left: 2rem;
   min-width: 250px;
+  width: calc(100% - 2rem);
   border-left: 6px solid;
   border-image: linear-gradient(to bottom, var(--primary-color), var(--secondary-color)) 1;
   transition: transform 0.2s, box-shadow 0.2s;
@@ -97,6 +98,15 @@
   color: var(--text-color);
 }
 
+ul.jobDescription {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+ul.jobDescription li+li {
+  margin-top: 0.5rem;
+}
+
 @media (max-width: 600px) {
   .timelineWrapper {
     max-width: 98vw;
@@ -109,6 +119,7 @@
     padding: 1rem 1rem;
     margin-left: 1.2rem;
     min-width: 0;
+    width: calc(100% - 1.2rem);
   }
   .timelineLine {
     left: 12px;

@@ -12,6 +12,7 @@ import { useSharedLenis } from '@/context/LenisContext';
 const Hero = () => {
   const lenis = useSharedLenis();
   const [showArrow, setShowArrow] = useState(true);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -24,6 +25,14 @@ const Hero = () => {
 
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const updatePreference = () => setPrefersReducedMotion(mediaQuery.matches);
+    updatePreference();
+    mediaQuery.addEventListener('change', updatePreference);
+    return () => mediaQuery.removeEventListener('change', updatePreference);
   }, []);
 
   const handleScroll = (e: React.MouseEvent<HTMLAnchorElement, MouseEvent>) => {
@@ -50,7 +59,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
           >
-            Hello , I&apos;m
+            Hello, I&apos;m
           </motion.div>
           <motion.h1 
             className={styles.title}
@@ -66,13 +75,17 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            <Typewriter
-              options={{
-                strings: ['AI & Full Stack Developer', 'React / Node / Python Enthusiast', 'Turning Ideas Into Interfaces', 'Building Smarter Systems'],
-                autoStart: true,
-                loop: true,
-              }}
-            />
+            {prefersReducedMotion ? (
+              <span>AI and Full Stack Developer</span>
+            ) : (
+              <Typewriter
+                options={{
+                  strings: ['AI and Full Stack Developer', 'Agentic AI with Python', 'React and NestJS'],
+                  autoStart: true,
+                  loop: true,
+                }}
+              />
+            )}
           </motion.div>
           <motion.div className={styles.socials}>
             <Tippy content="GitHub: MADHUSANKAR541" placement="top" theme="dark-preview">

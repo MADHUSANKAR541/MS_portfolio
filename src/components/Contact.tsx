@@ -30,7 +30,7 @@ const Contact = () => {
       <div className={styles.container}>
         <motion.h2 variants={itemVariants} className={styles.title}>Get In Touch</motion.h2>
         <motion.p variants={itemVariants} className={styles.description}>
-          I&apos;m always open to discussing new projects, creative ideas, or opportunities to be part of an ambitious vision.
+          Happy to talk about projects, collaboration or AI and full stack work. Email is the quickest way to reach me.
         </motion.p>
         <div className={styles.contactInfo}>
           <motion.a href="mailto:madhusankar0a56@gmail.com" className={styles.infoItem} variants={itemVariants}>
@@ -41,7 +41,7 @@ const Contact = () => {
           </motion.a>
         </div>
         <div className={styles.socialLinks}>
-          <motion.a href="https://www.linkedin.com/in/ms056" target="_blank" rel="noopener noreferrer" variants={itemVariants}><FaLinkedin /></motion.a>
+          <motion.a href="https://www.linkedin.com/in/ms056/" target="_blank" rel="noopener noreferrer" variants={itemVariants}><FaLinkedin /></motion.a>
           <motion.a href="https://github.com/MADHUSANKAR541" target="_blank" rel="noopener noreferrer" variants={itemVariants}><FaGithub /></motion.a>
         </div>
         <motion.div variants={itemVariants} className={styles.copy}>

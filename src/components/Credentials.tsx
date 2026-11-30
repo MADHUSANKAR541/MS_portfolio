@@ -49,6 +49,27 @@ const certifications = [
   },
 ];
 
+const achievements = [
+  {
+    title: 'Winner, Thiran national hackathon',
+    organiser: 'Sri Eshwar College of Engineering',
+    detail: '2025',
+  },
+  {
+    title: 'Winner, Blaze the Trail 2.0',
+    organiser: "St. Joseph's Institute of Technology",
+    detail: '2025',
+  },
+  {
+    title: 'Best Outgoing Student',
+    organiser: 'Department of AI and Data Science',
+  },
+  {
+    title: 'Award winner at AI Frenzy',
+    organiser: 'Digital art project',
+  },
+];
+
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
   visible: {
@@ -92,6 +113,22 @@ const Credentials = () => {
                 <a href={cert.url} target="_blank" rel="noopener noreferrer" className={styles.link}>
                   View Certificate
                 </a>
+              </li>
+            ))}
+          </ul>
+        </motion.div>
+        <motion.div className={styles.achievements} variants={itemVariants}>
+          <h3 className={styles.subTitle}>Achievements</h3>
+          <ul>
+            {achievements.map((achievement) => (
+              <li key={achievement.title} className={styles.achievementCard}>
+                <strong>{achievement.title}</strong>
+                <span className={styles.achievementOrganiser}>
+                  {' '}&ndash; {achievement.organiser}
+                </span>
+                {achievement.detail && (
+                  <span className={styles.achievementDetail}> | {achievement.detail}</span>
+                )}
               </li>
             ))}
           </ul>
