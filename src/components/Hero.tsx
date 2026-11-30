@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react';
 import Tippy from '@tippyjs/react';
 import Typewriter from 'typewriter-effect';
 import styles from './Hero.module.scss';
-import { FiArrowDown, FiGithub, FiLinkedin, FiInstagram, FiMail, FiPhone } from 'react-icons/fi';
+import { FiArrowDown, FiGithub, FiLinkedin, FiMail, FiPhone } from 'react-icons/fi';
 import GenerativeBackground from './GenerativeBackground';
 import { useSharedLenis } from '@/context/LenisContext';
 
@@ -93,9 +93,6 @@ const Hero = () => {
             </Tippy>
             <Tippy content="LinkedIn: ms056" placement="top" theme="dark-preview">
               <a href="https://www.linkedin.com/in/ms056" target="_blank" rel="noopener noreferrer"><FiLinkedin /></a>
-            </Tippy>
-            <Tippy content="Instagram: Choco_boy057" placement="top" theme="dark-preview">
-              <a href="https://www.instagram.com/Choco_boy057/#" target="_blank" rel="noopener noreferrer"><FiInstagram /></a>
             </Tippy>
             <Tippy content="Email: madhusankar0a56@gmail.com" placement="top" theme="dark-preview">
               <a href="mailto:madhusankar0a56@gmail.com"><FiMail /></a>
