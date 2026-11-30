@@ -14,57 +14,36 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
-  max-width: 1100px;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
   margin: 0 auto;
 }
 
-.skillGroup {
-  background-color: var(--background-color);
-  border: 1px solid rgba(106, 13, 173, 0.2);
-  border-radius: 12px;
+.skillCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   padding: 1.5rem;
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  background-color: var(--background-color);
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 
   &:hover {
-    transform: translateY(-4px);
-    border-color: var(--primary-color);
-    box-shadow: 0 12px 28px rgba(106, 13, 173, 0.12);
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
   }
 }
 
-.groupTitle {
-  color: var(--text-color);
-  font-size: 1.25rem;
+.skillIcon {
+  font-size: 3rem;
+  color: var(--primary-color);
   margin-bottom: 1rem;
 }
 
-.chipContainer {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem;
-}
-
-.skillChip {
-  background-color: var(--primary-color);
-  color: #fff;
-  border-radius: 999px;
-  padding: 0.45rem 0.75rem;
-  font-size: 0.9rem;
+.skillName {
+  font-size: 1rem;
   font-weight: 500;
-
-  &:hover {
-    background-color: var(--secondary-color);
-  }
-}
-
-@media (max-width: 600px) {
-  .skills {
-    padding: 4rem 1rem;
-  }
-
-  .grid {
-    grid-template-columns: 1fr;
-  }
-}
+  color: var(--text-color);
+} 

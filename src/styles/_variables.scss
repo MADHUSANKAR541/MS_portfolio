@@ -1,7 +1,7 @@
 :root {
   --primary-color: #6a0dad;
   --secondary-color: #a94bcf;
-
+  
   --light-background: #f4f4f9;
   --light-text: #333333;
   --light-card-bg: #ffffff;
@@ -9,17 +9,17 @@
   --light-hero-bg: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
   --light-hero-text: #333333;
 
-  --dark-background: #000000;
+  --dark-background: #1a1a1a;
   --dark-text: #f4f4f9;
-  --dark-card-bg: #111111;
-  --dark-header-scrolled-bg: rgba(0, 0, 0, 0.8);
-  --dark-hero-bg: linear-gradient(135deg, #000000 0%, #000000 100%);
+  --dark-card-bg: #2c2c2c;
+  --dark-header-scrolled-bg: rgba(26, 26, 26, 0.8);
+  --dark-hero-bg: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
   --dark-hero-text: #ffffff;
 
   // Footer
   --light-footer-bg: #e0e0e0;
   --light-footer-text: #333333;
-  --dark-footer-bg: #000000;
+  --dark-footer-bg: #111111;
   --dark-footer-text: #f4f4f9;
 
   // Modal Overlay
@@ -57,4 +57,4 @@
   --footer-text: var(--dark-footer-text);
   --modal-overlay-bg: var(--dark-modal-overlay-bg);
   --modal-overlay-blur: var(--dark-modal-overlay-blur);
-}
+} 

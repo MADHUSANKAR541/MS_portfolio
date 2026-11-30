@@ -8,13 +8,8 @@ import { LenisProvider } from "@/context/LenisContext";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Madhu Sankar S – AI and Full Stack Developer",
-  description: "Madhu Sankar S – AI and Full Stack Developer",
-  openGraph: {
-    title: "Madhu Sankar S – AI and Full Stack Developer",
-    description: "Madhu Sankar S – AI and Full Stack Developer",
-    type: "website",
-  },
+  title: "Madhu Sankar - Portfolio",
+  description: "AI & Full Stack Portfolio of Madhu Sankar S",
   icons: {
     icon: "/icon.png",
   },
