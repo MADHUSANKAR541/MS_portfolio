@@ -12,11 +12,11 @@ export default function Home() {
     <main>
       <Hero />
       <ScrollScene><About /></ScrollScene>
-      <ScrollScene><Projects /></ScrollScene>
       <ScrollScene><Experience /></ScrollScene>
+      <ScrollScene><Projects /></ScrollScene>
       <ScrollScene><Skills /></ScrollScene>
       <ScrollScene><Credentials /></ScrollScene>
       <Contact />
-      </main>
+    </main>
   );
 }

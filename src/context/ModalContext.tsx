@@ -7,7 +7,9 @@ type Project = {
   title: string;
   description: string;
   tech: string[];
-  link: string;
+  link?: string;
+  liveLink?: string;
+  badge?: string;
 };
 
 interface ModalContextType {
@@ -33,4 +35,4 @@ export const useModal = () => {
     throw new Error('useModal must be used within a ModalProvider');
   }
   return context;
-}; 
+};

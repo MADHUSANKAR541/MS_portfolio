@@ -8,44 +8,34 @@ const education = {
   institution: "St. Joseph's Institute of Technology, Chennai",
   degree: "B.Tech in Artificial Intelligence and Data Science",
   year: "2022 – 2026",
-  cgpa: "8.92",
+  cgpa: "9.03",
 };
 
 const certifications = [
+  { title: 'OpenAI Generative AI', issuer: 'Infosys' },
+  { title: 'Introduction to MongoDB', issuer: 'MongoDB' },
+  { title: 'Database Management System', issuer: 'NPTEL' },
+  { title: 'Java Programming', issuer: 'NPTEL' },
+];
+
+const achievements = [
   {
-    title: 'Next Gen Leaders Program',
-    issuer: 'DWDG',
-    url: '#',
+    title: 'Winner, Thiran national hackathon',
+    organiser: 'Sri Eshwar College of Engineering',
+    detail: '2025',
   },
   {
-    title: 'Database Management System',
-    issuer: 'NPTEL',
-    url: '#',
+    title: 'Winner, Blaze the Trail 2.0',
+    organiser: "St. Joseph's Institute of Technology",
+    detail: '2025',
   },
   {
-    title: 'Java Programming',
-    issuer: 'NPTEL',
-    url: '#',
+    title: 'Best Outgoing Student',
+    organiser: 'Department of AI and Data Science',
   },
   {
-    title: 'OpenAI Generative AI',
-    issuer: 'Infosys',
-    url: '#',
-  },
-  {
-    title: 'Introduction to MongoDB',
-    issuer: 'MongoDB',
-    url: '#',
-  },
-  {
-    title: 'IIT Bombay Java Certification',
-    issuer: 'IIT Bombay',
-    url: '#',
-  },
-  {
-    title: 'Raspberry Pi Course Certificate',
-    issuer: '',
-    url: '#',
+    title: 'Award winner at AI Frenzy',
+    organiser: 'Digital art project',
   },
 ];
 
@@ -64,8 +54,8 @@ const itemVariants: Variants = {
 
 const Credentials = () => {
   return (
-    <motion.section 
-      id="credentials" 
+    <motion.section
+      id="credentials"
       className={styles.credentials}
       variants={containerVariants}
       initial="hidden"
@@ -88,10 +78,22 @@ const Credentials = () => {
               <li key={idx}>
                 <span className={styles.certTitle}>{cert.title}</span>
                 {cert.issuer && <span className={styles.issuer}> &ndash; {cert.issuer}</span>}
-                <br />
-                <a href={cert.url} target="_blank" rel="noopener noreferrer" className={styles.link}>
-                  View Certificate
-                </a>
+              </li>
+            ))}
+          </ul>
+        </motion.div>
+        <motion.div className={styles.achievements} variants={itemVariants}>
+          <h3 className={styles.subTitle}>Achievements</h3>
+          <ul>
+            {achievements.map((achievement, idx) => (
+              <li key={idx} className={styles.achievementCard}>
+                <strong>{achievement.title}</strong>
+                <span className={styles.achievementOrganiser}>
+                  {' '}&ndash; {achievement.organiser}
+                </span>
+                {achievement.detail && (
+                  <span className={styles.achievementDetail}> | {achievement.detail}</span>
+                )}
               </li>
             ))}
           </ul>
@@ -101,4 +103,4 @@ const Credentials = () => {
   );
 };
 
-export default Credentials; 
+export default Credentials;

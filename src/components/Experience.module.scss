@@ -64,17 +64,18 @@
   background: var(--background-color);
   border-radius: 12px;
   padding: 1.5rem 2rem;
-  box-shadow: 0 2px 16px rgba(0,0,0,0.10);
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.10);
   margin-left: 2rem;
   min-width: 250px;
+  width: calc(100% - 2rem);
   border-left: 6px solid;
   border-image: linear-gradient(to bottom, var(--primary-color), var(--secondary-color)) 1;
-  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 8px 28px rgba(106, 13, 173, 0.12);
 }
 
 .timelineContent:hover {
   transform: scale(1.03) translateY(-2px);
-  box-shadow: 0 6px 32px rgba(0,0,0,0.18);
+  box-shadow: 0 6px 32px rgba(0, 0, 0, 0.18);
 }
 
 .jobRole {
@@ -97,26 +98,67 @@
   color: var(--text-color);
 }
 
+ul.jobDescription {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+ul.jobDescription li+li {
+  margin-top: 0.5rem;
+}
+
+.compactItem {
+  min-height: 0;
+  padding: 0.35rem 0 0.35rem 4rem;
+}
+
+.compactItem .timelineDot {
+  top: 9px;
+}
+
+.compactContent {
+  min-width: 0;
+  width: 100%;
+  padding: 0.75rem 1.25rem;
+  border-left-width: 4px;
+}
+
+.compactText {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text-color);
+}
+
+.compactText strong {
+  font-weight: 600;
+}
+
 @media (max-width: 600px) {
   .timelineWrapper {
     max-width: 98vw;
     padding-left: 0;
   }
+
   .timelineItem {
     padding: 1rem 0 2rem 2.5rem;
   }
+
   .timelineContent {
     padding: 1rem 1rem;
     margin-left: 1.2rem;
     min-width: 0;
+    width: calc(100% - 1.2rem);
   }
+
   .timelineLine {
     left: 12px;
     width: 4px;
   }
+
   .timelineDot {
     left: 0px;
     width: 20px;
     height: 20px;
   }
-} 
+}

@@ -10,8 +10,9 @@ type Project = {
   title: string;
   description: string;
   tech: string[];
-  link: string;
+  link?: string;
   liveLink?: string;
+  badge?: string;
 };
 
 interface ProjectModalProps {
@@ -68,12 +69,14 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
             ))}
           </div>
           <div className={styles.modalActions}>
-            <Magnetic>
-              <a href={project.link} target="_blank" rel="noopener noreferrer" className={styles.projectLink}>
-                View Project
-              </a>
-            </Magnetic>
-            {project.liveLink && (
+            {project.link && project.link !== '#' && (
+              <Magnetic>
+                <a href={project.link} target="_blank" rel="noopener noreferrer" className={styles.projectLink}>
+                  View Project
+                </a>
+              </Magnetic>
+            )}
+            {project.liveLink && project.liveLink !== '#' && (
               <Magnetic>
                 <a href={project.liveLink} target="_blank" rel="noopener noreferrer" className={`${styles.projectLink} ${styles.liveLink}`}>
                   Live
@@ -90,4 +93,4 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
   );
 };
 
-export default ProjectModal; 
+export default ProjectModal;

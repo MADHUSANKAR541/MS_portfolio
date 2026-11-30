@@ -31,6 +31,7 @@
 
 .desktopNav {
   display: none;
+
   @media (min-width: 768px) {
     display: flex;
     gap: 2rem;
@@ -55,6 +56,7 @@
 
     &:hover {
       color: var(--primary-color);
+
       &::after {
         width: 100%;
       }
@@ -66,6 +68,7 @@
   display: flex;
   align-items: center;
   gap: 1rem;
+
   @media (min-width: 768px) {
     display: none;
   }
@@ -106,8 +109,17 @@
 
 .themeToggleWrapper {
   display: none;
+
   @media (min-width: 768px) {
     display: flex;
     align-items: center;
   }
-} 
+}
+
+.active {
+  color: var(--primary-color) !important;
+}
+
+.active::after {
+  width: 100% !important;
+}

@@ -15,7 +15,7 @@ const PageContent = ({ children }: { children: ReactNode }) => {
   const { selectedProject, setSelectedProject } = useModal();
   const [isClient, setIsClient] = useState(false);
   const [showKonami, setShowKonami] = useState(false);
-  
+
   const onKonami = useCallback(() => {
     setShowKonami(true);
   }, []);
@@ -25,7 +25,7 @@ const PageContent = ({ children }: { children: ReactNode }) => {
   useEffect(() => {
     setIsClient(true);
   }, []);
-  
+
   return (
     <ThemeProvider>
       <CursorProvider>
