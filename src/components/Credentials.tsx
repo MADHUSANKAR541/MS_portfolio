@@ -8,44 +8,37 @@ const education = {
   institution: "St. Joseph's Institute of Technology, Chennai",
   degree: "B.Tech in Artificial Intelligence and Data Science",
   year: "2022 – 2026",
-  cgpa: "8.92",
+  cgpa: "9.03",
 };
 
 const certifications = [
   {
     title: 'Next Gen Leaders Program',
     issuer: 'DWDG',
-    url: '#',
   },
   {
     title: 'Database Management System',
     issuer: 'NPTEL',
-    url: '#',
   },
   {
     title: 'Java Programming',
     issuer: 'NPTEL',
-    url: '#',
   },
   {
     title: 'OpenAI Generative AI',
     issuer: 'Infosys',
-    url: '#',
   },
   {
     title: 'Introduction to MongoDB',
     issuer: 'MongoDB',
-    url: '#',
   },
   {
     title: 'IIT Bombay Java Certification',
     issuer: 'IIT Bombay',
-    url: '#',
   },
   {
     title: 'Raspberry Pi Course Certificate',
     issuer: '',
-    url: '#',
   },
 ];
 
@@ -105,14 +98,10 @@ const Credentials = () => {
         <motion.div className={styles.certifications} variants={itemVariants}>
           <h3 className={styles.subTitle}><FaCertificate /> Certifications</h3>
           <ul>
-            {certifications.map((cert, idx) => (
-              <li key={idx}>
+            {certifications.map((cert) => (
+              <li key={cert.title}>
                 <span className={styles.certTitle}>{cert.title}</span>
                 {cert.issuer && <span className={styles.issuer}> &ndash; {cert.issuer}</span>}
-                <br />
-                <a href={cert.url} target="_blank" rel="noopener noreferrer" className={styles.link}>
-                  View Certificate
-                </a>
               </li>
             ))}
           </ul>

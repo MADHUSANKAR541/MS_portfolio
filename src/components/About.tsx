@@ -37,7 +37,7 @@ const About = () => {
         <div className={styles.textCol}>
           <motion.h2 variants={itemVariants} className={styles.title}>About Me</motion.h2>
           <motion.p variants={itemVariants} className={styles.description}>
-            AI and full stack developer with over a year of industry experience on client projects, working with React and NestJS and integrating AI features into those applications. I now work at Infosys as a Specialist Programmer, building Agentic AI applications in Python with LangGraph, FastAPI and RAG. I also work on computer vision research, including a deepfake detection project, and hold a B.Tech in Artificial Intelligence and Data Science (2026) with a CGPA of 8.92.
+            AI and full stack developer with over a year of industry experience on client projects, working with React and NestJS and integrating AI features into those applications. I now work at Infosys as a Specialist Programmer, building Agentic AI applications in Python with LangGraph, FastAPI and RAG. I also work on computer vision research, including a deepfake detection project, and hold a B.Tech in Artificial Intelligence and Data Science (2026) with a CGPA of 9.03.
           </motion.p>
           <motion.div variants={itemVariants} className={styles.socialLinks}>
             <a href="https://www.linkedin.com/in/ms056" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
